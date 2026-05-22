@@ -1,1 +1,1 @@
-Welcome to the website-lifehata wiki!
+Вітаємо на lifehata!
